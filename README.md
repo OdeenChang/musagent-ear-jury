@@ -1,7 +1,10 @@
 # MusAgent v2.0 — Ear Jury: Genre-Conditioned Deterministic Audio Verification
 
-> **Interactive Static Showcase (GitHub Pages):** Open [`index.html`](./index.html) (zero external dependencies, includes live Before/After audio A/B clips).
-> **Technical Paper (PDF):** [Ear Jury: Genre-Conditioned Deterministic Audio Verification for Self-Refining Music-Generation Agents](./paper/Ear_Jury_Paper.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24575654.svg)](https://doi.org/10.5281/zenodo.24575654)
+
+> **Interactive Static Showcase (GitHub Pages):** https://odeenchang.github.io/musagent-ear-jury/ (includes live Before/After audio A/B clips).
+> **Published Preprint (Zenodo DOI):** [10.5281/zenodo.24575654](https://doi.org/10.5281/zenodo.24575654) — *Ear Jury: Genre-Conditioned Deterministic Audio Verification for Self-Refining Music-Generation Agents* (Yuyang Zhang)
+> **Local PDF:** [`paper/Ear_Jury_Paper.pdf`](./paper/Ear_Jury_Paper.pdf)
 
 ---
 
@@ -25,3 +28,16 @@
 1. **Masterpiece Falsification of Universal Audio Thresholds:** All **6/6** canonical Disco classics (*Stayin' Alive*, *Get Lucky*, *One More Time*, *I Feel Love*, *September*, *Le Freak*) violate universal repetition (`copy% > 0.45`), and *One More Time* violates acoustic high-frequency harshness (`0.142 > 0.10`), proving verification gates must be **genre-conditioned**.
 2. **Solving the Slow-Solo False Positive (`thin_texture v2`):** Adding a **350–4,000 Hz Mid-Band Harmonic Energy Share (`<12%`)** guard separates genuine hollowing/pumping drop-outs (`3.4%–6.8%`) from legitimate slow melodic guitar solos (`22.7%–32.4%`) by a **4.3x–6.8x margin** with zero overlap.
 3. **Full Decision Traceability & Two-Layer Originality:** Every session logs prompt compilation, DSP readings, and gate interceptions to `decision_log.jsonl`; all 20 finals pass Chromaprint sliding BER (`0.435–0.478` vs. `0.35` copy threshold) and CLAP audio-cosine checks (`19/20` below inter-masterpiece mean `0.594`).
+
+## Citation
+
+```bibtex
+@misc{zhang2026earjury,
+  author       = {Zhang, Yuyang},
+  title        = {Ear Jury: Genre-Conditioned Deterministic Audio Verification for Self-Refining Music-Generation Agents},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24575654},
+  url          = {https://doi.org/10.5281/zenodo.24575654}
+}
+```
